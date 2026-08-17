@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """pylsm.lsm — a complete LSM-tree storage engine in pure stdlib Python.
 
+SPDX-License-Identifier: Apache-2.0
+
 The Log-Structured Merge-Tree (O'Neil et al., 1996) is the storage backbone
 of LevelDB, RocksDB, HBase, Cassandra, ScyllaDB...: writes land in an
 in-memory sorted structure (the *memtable*), get flushed to immutable,

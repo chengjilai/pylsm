@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """pylsm — a log-structured merge-tree key/value store, pure stdlib.
 
+SPDX-License-Identifier: Apache-2.0
+
 CLI: put/get/delete/scan/flush/compact over a data directory.
 """
 
