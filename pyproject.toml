@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pylsm"
+version = "0.1.0"
+description = "A from-scratch LSM-tree storage engine in pure stdlib Python"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [{ name = "chengjilai" }]
+keywords = ["lsm-tree", "storage", "key-value", "sstable", "wal"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Database :: Database Engines/Servers",
+    "License :: OSI Approved :: Apache Software License",
+]
+
+[project.scripts]
+pylsm = "pylsm.cli:main"
+
+[tool.setuptools]
+packages = ["pylsm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
